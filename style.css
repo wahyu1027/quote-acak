@@ -1,0 +1,52 @@
+.quote-generator {
+    width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #0d0202;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    
+}
+
+#quoteDisplay{
+     word-wrap: break-word;      /* Memecah kata panjang */
+  white-space: normal;        /* Membolehkan turun baris */
+  overflow-wrap: break-word;  /* Standar modern */
+  padding: 10px;
+}
+
+.quote-generator p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.quote-generator input {
+ 
+  padding: 10px;
+     width: 90%;
+     height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    
+   
+
+}
+
+.quote-generator button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.quote-generator button:hover {
+    background-color: #0056b3;
+}
